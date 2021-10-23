@@ -1,1 +1,8 @@
-Indice
+# INDICE
+
+[Analisis del proyecto](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Análisis-Sistema-Bartender)
+
+[Arquitectura seleccionada](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Arquitectura)
+
+[Propuesta de trabajo](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Propuesta)
+
