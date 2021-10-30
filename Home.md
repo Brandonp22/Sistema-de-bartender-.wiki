@@ -10,4 +10,4 @@
 
 [Propuesta UI/UX](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Propuesta-UI-UX)
 
-[Diseño basado en el usuario]()
+[Diseño basado en el usuario](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Diseño-basado-en-el-usuario)
