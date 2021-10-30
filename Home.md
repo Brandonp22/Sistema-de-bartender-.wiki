@@ -8,6 +8,6 @@
 
 [Enfoque estratégico](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Enfoque-estratégico)
 
-[Propuesta UI/UX]()
+[Propuesta UI/UX](https://github.com/Brandonp22/Sistema-de-bartender-/wiki/Propuesta-UI-UX)
 
 [Diseño basado en el usuario]()
